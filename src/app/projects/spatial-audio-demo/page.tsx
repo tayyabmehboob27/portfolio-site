@@ -104,25 +104,25 @@ export default function SpatialAudioDemo() {
 
   return (
     <div className="max-w-2xl mx-auto px-6 py-16">
-      <Link href="/#projects" className="text-sm text-neutral-500 hover:text-neutral-300">
+      <Link href="/#projects" className="text-sm text-neutral-600 hover:text-[var(--ink)]">
         ← Back to projects
       </Link>
 
-      <h1 className="text-3xl font-semibold mt-6 mb-3">Interactive Spatial Audio Demo</h1>
-      <p className="text-neutral-400 mb-8 leading-relaxed">
+      <h1 className="font-mono text-3xl font-semibold mt-6 mb-3">Interactive Spatial Audio Demo</h1>
+      <p className="text-neutral-700 mb-8 leading-relaxed max-w-[68ch]">
         A lightweight web recreation of the core question behind my Master&apos;s
         thesis: can you tell where a sound is coming from using audio alone,
         no visual cues? This runs on the browser&apos;s built-in HRTF binaural
         panning, not the Meta XR Acoustics SDK I used in the actual VR study,
         so treat it as a fun approximation rather than a lab-grade replication.
-        <strong className="text-neutral-300"> Headphones required</strong> — it
+        <strong className="text-[var(--ink)]"> Headphones required</strong> — it
         won&apos;t work through speakers.
       </p>
 
-      <div className="glow-card rounded-2xl border border-neutral-800 bg-neutral-900/40 p-8">
-        <div className="relative w-64 h-64 mx-auto mb-8 rounded-full border border-neutral-800">
-          <div className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-3 h-3 rounded-full bg-neutral-600" />
-          <span className="absolute left-1/2 -translate-x-1/2 -top-6 text-xs text-neutral-500">
+      <div className="card p-8">
+        <div className="relative w-64 h-64 mx-auto mb-8 rounded-full border border-neutral-300">
+          <div className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-3 h-3 rounded-full bg-neutral-500" />
+          <span className="absolute left-1/2 -translate-x-1/2 -top-6 text-xs text-neutral-600">
             front
           </span>
           {DIRECTIONS.map((d) => {
@@ -139,7 +139,7 @@ export default function SpatialAudioDemo() {
                 className={`absolute -translate-x-1/2 -translate-y-1/2 w-11 h-11 rounded-full text-[10px] leading-tight flex items-center justify-center border transition
                   ${isTarget ? "bg-emerald-500 border-emerald-400 text-neutral-900 font-semibold" : ""}
                   ${isWrongGuess ? "bg-red-500/80 border-red-400 text-neutral-900 font-semibold" : ""}
-                  ${!isTarget && !isWrongGuess ? "bg-neutral-900 border-neutral-700 hover:border-neutral-500 disabled:opacity-40" : ""}
+                  ${!isTarget && !isWrongGuess ? "bg-neutral-900 border-neutral-700 text-neutral-100 hover:border-neutral-500 disabled:opacity-40" : ""}
                 `}
                 title={d.label}
               >
@@ -151,23 +151,17 @@ export default function SpatialAudioDemo() {
 
         <div className="flex flex-col items-center gap-4">
           {!target && (
-            <button
-              onClick={startRound}
-              className="btn-gradient px-6 py-3 rounded-full text-neutral-950 font-medium"
-            >
+            <button onClick={startRound} className="btn-primary px-6 py-3 font-medium">
               Play a sound
             </button>
           )}
 
           {target && !revealed && (
             <div className="text-center">
-              <p className="text-neutral-400 text-sm mb-3">
+              <p className="text-neutral-600 text-sm mb-3">
                 {playing ? "Playing…" : "Click a point on the circle where you heard it."}
               </p>
-              <button
-                onClick={replay}
-                className="btn-outline px-4 py-2 rounded-full border border-neutral-700 text-sm"
-              >
+              <button onClick={replay} className="btn-secondary px-4 py-2 text-sm">
                 Replay sound
               </button>
             </div>
@@ -177,24 +171,21 @@ export default function SpatialAudioDemo() {
             <div className="text-center">
               <p className="mb-1">
                 {guess?.key === target.key ? (
-                  <span className="text-emerald-400 font-medium">Correct — it was {target.label}.</span>
+                  <span className="text-emerald-600 font-medium">Correct — it was {target.label}.</span>
                 ) : (
-                  <span className="text-red-400 font-medium">
+                  <span className="text-red-600 font-medium">
                     Not quite — it was {target.label}, you guessed {guess?.label}.
                   </span>
                 )}
               </p>
-              <button
-                onClick={startRound}
-                className="btn-gradient mt-3 px-6 py-3 rounded-full text-neutral-950 font-medium"
-              >
+              <button onClick={startRound} className="btn-primary mt-3 px-6 py-3 font-medium">
                 Next sound
               </button>
             </div>
           )}
         </div>
 
-        <p className="text-center text-sm text-neutral-500 mt-8">
+        <p className="text-center text-sm text-neutral-600 mt-8">
           Score: {score.correct} / {score.total}
           {score.total > 0 && (
             <span> ({Math.round((score.correct / score.total) * 100)}%)</span>
@@ -202,10 +193,10 @@ export default function SpatialAudioDemo() {
         </p>
       </div>
 
-      <p className="text-sm text-neutral-500 mt-8 leading-relaxed">
+      <p className="text-sm text-neutral-600 mt-8 leading-relaxed max-w-[68ch]">
         For context: in the actual thesis study, 24 participants located sound
         sources in a full VR environment (not just left/right/front/back on a
-        flat circle) with <strong className="text-neutral-400">63% accuracy</strong>,
+        flat circle) with <strong className="text-neutral-800">63% accuracy</strong>,
         well above chance. Front-back confusion in particular is a well
         documented, genuine perceptual challenge in binaural audio, not a bug
         in this demo, so don&apos;t worry if those two trip you up.
