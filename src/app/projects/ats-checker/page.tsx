@@ -46,7 +46,7 @@ export default function AtsChecker() {
             onChange={(e) => setCv(e.target.value)}
             rows={12}
             placeholder="Paste your CV content here…"
-            className="w-full rounded-xl bg-neutral-900 border border-neutral-800 p-3 text-sm text-neutral-200 placeholder:text-neutral-600 focus:outline-none focus:border-neutral-600"
+            className="w-full rounded-xl bg-neutral-900 border border-neutral-800 p-3 text-sm text-neutral-200 placeholder:text-neutral-600 transition-colors focus:outline-none focus:border-violet-500/60"
           />
         </div>
         <div>
@@ -56,7 +56,7 @@ export default function AtsChecker() {
             onChange={(e) => setJd(e.target.value)}
             rows={12}
             placeholder="Paste the job posting text here…"
-            className="w-full rounded-xl bg-neutral-900 border border-neutral-800 p-3 text-sm text-neutral-200 placeholder:text-neutral-600 focus:outline-none focus:border-neutral-600"
+            className="w-full rounded-xl bg-neutral-900 border border-neutral-800 p-3 text-sm text-neutral-200 placeholder:text-neutral-600 transition-colors focus:outline-none focus:border-violet-500/60"
           />
         </div>
       </div>
@@ -64,13 +64,13 @@ export default function AtsChecker() {
       <button
         onClick={runCheck}
         disabled={!cv.trim() || !jd.trim()}
-        className="px-6 py-3 rounded-full bg-neutral-100 text-neutral-900 font-medium hover:bg-white transition disabled:opacity-40 disabled:cursor-not-allowed"
+        className="btn-gradient px-6 py-3 rounded-full text-neutral-950 font-medium disabled:opacity-40 disabled:cursor-not-allowed disabled:hover:transform-none"
       >
         Check score
       </button>
 
       {result && (
-        <div className="mt-10 rounded-2xl border border-neutral-800 p-6">
+        <div className="glow-card mt-10 rounded-2xl border border-neutral-800 bg-neutral-900/40 p-6">
           {result.jdKeywords.length === 0 ? (
             <p className="text-neutral-400">
               I couldn&apos;t detect any recognizable skill keywords in the job

@@ -119,7 +119,7 @@ export default function SpatialAudioDemo() {
         won&apos;t work through speakers.
       </p>
 
-      <div className="rounded-2xl border border-neutral-800 p-8">
+      <div className="glow-card rounded-2xl border border-neutral-800 bg-neutral-900/40 p-8">
         <div className="relative w-64 h-64 mx-auto mb-8 rounded-full border border-neutral-800">
           <div className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-3 h-3 rounded-full bg-neutral-600" />
           <span className="absolute left-1/2 -translate-x-1/2 -top-6 text-xs text-neutral-500">
@@ -153,7 +153,7 @@ export default function SpatialAudioDemo() {
           {!target && (
             <button
               onClick={startRound}
-              className="px-6 py-3 rounded-full bg-neutral-100 text-neutral-900 font-medium hover:bg-white transition"
+              className="btn-gradient px-6 py-3 rounded-full text-neutral-950 font-medium"
             >
               Play a sound
             </button>
@@ -166,7 +166,7 @@ export default function SpatialAudioDemo() {
               </p>
               <button
                 onClick={replay}
-                className="px-4 py-2 rounded-full border border-neutral-700 text-sm hover:border-neutral-500 transition"
+                className="btn-outline px-4 py-2 rounded-full border border-neutral-700 text-sm"
               >
                 Replay sound
               </button>
@@ -186,7 +186,7 @@ export default function SpatialAudioDemo() {
               </p>
               <button
                 onClick={startRound}
-                className="mt-3 px-6 py-3 rounded-full bg-neutral-100 text-neutral-900 font-medium hover:bg-white transition"
+                className="btn-gradient mt-3 px-6 py-3 rounded-full text-neutral-950 font-medium"
               >
                 Next sound
               </button>

@@ -1,8 +1,11 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #08080c;
+  --foreground: #f4f4f5;
+  --accent-from: #6366f1;
+  --accent-via: #8b5cf6;
+  --accent-to: #22d3ee;
 }
 
 @theme inline {
@@ -12,15 +15,125 @@
   --font-mono: var(--font-geist-mono);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Gradient text */
+.gradient-text {
+  background-image: linear-gradient(90deg, var(--accent-from), var(--accent-via), var(--accent-to));
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+/* Card hover glow */
+.glow-card {
+  position: relative;
+  transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+.glow-card:hover {
+  transform: translateY(-3px);
+  border-color: rgba(139, 92, 246, 0.45);
+  box-shadow:
+    0 0 0 1px rgba(139, 92, 246, 0.12),
+    0 24px 48px -24px rgba(99, 102, 241, 0.45);
+}
+
+/* Gradient button */
+.btn-gradient {
+  background-image: linear-gradient(90deg, var(--accent-from), var(--accent-via));
+  transition: filter 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
+}
+.btn-gradient:hover {
+  filter: brightness(1.12);
+  transform: translateY(-1px);
+  box-shadow: 0 12px 24px -12px rgba(99, 102, 241, 0.6);
+}
+
+/* Outline button hover */
+.btn-outline {
+  transition: border-color 0.25s ease, background-color 0.25s ease, transform 0.25s ease;
+}
+.btn-outline:hover {
+  transform: translateY(-1px);
+  border-color: rgba(139, 92, 246, 0.6);
+  background-color: rgba(139, 92, 246, 0.08);
+}
+
+/* Ambient blurred background blobs, fixed behind all content */
+.bg-ambient {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  pointer-events: none;
+}
+.bg-ambient::before,
+.bg-ambient::after {
+  content: "";
+  position: absolute;
+  width: 42rem;
+  height: 42rem;
+  border-radius: 9999px;
+  filter: blur(120px);
+  opacity: 0.16;
+}
+.bg-ambient::before {
+  top: -14rem;
+  left: -10rem;
+  background: var(--accent-from);
+}
+.bg-ambient::after {
+  bottom: -16rem;
+  right: -12rem;
+  background: var(--accent-to);
+}
+
+/* Scroll-reveal animation, driven by IntersectionObserver toggling .is-visible */
+@keyframes reveal-up {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.reveal {
+  opacity: 0;
+}
+.reveal.is-visible {
+  animation: reveal-up 0.7s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+/* Subtle floating pulse used behind hero */
+@keyframes pulse-slow {
+  0%,
+  100% {
+    opacity: 0.16;
+  }
+  50% {
+    opacity: 0.26;
+  }
+}
+.pulse-slow {
+  animation: pulse-slow 6s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal {
+    opacity: 1 !important;
+    animation: none !important;
+  }
+  .glow-card,
+  .btn-gradient,
+  .btn-outline {
+    transition: none !important;
+  }
+  .pulse-slow {
+    animation: none !important;
+  }
 }
