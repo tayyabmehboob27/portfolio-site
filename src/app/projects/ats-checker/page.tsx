@@ -152,7 +152,7 @@ export default function AtsChecker() {
               <button
                 onClick={() => fileInputRef.current?.click()}
                 disabled={fileLoading}
-                className="btn-secondary px-4 py-2 text-sm mb-3"
+                className="btn-secondary-dark px-4 py-2 text-sm mb-3"
               >
                 {fileLoading ? "Reading file…" : "Choose PDF or DOCX"}
               </button>
@@ -209,7 +209,7 @@ export default function AtsChecker() {
                 <button
                   onClick={fetchJdFromUrl}
                   disabled={urlLoading || !jdUrl.trim()}
-                  className="btn-secondary px-3 py-2 text-sm shrink-0 disabled:opacity-40"
+                  className="btn-secondary-dark px-3 py-2 text-sm shrink-0 disabled:opacity-40"
                 >
                   {urlLoading ? "Fetching…" : "Fetch"}
                 </button>

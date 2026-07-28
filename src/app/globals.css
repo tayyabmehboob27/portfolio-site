@@ -74,6 +74,20 @@ body {
   color: var(--signal-ink);
 }
 
+/* Same shape as .btn-secondary, but for buttons that sit inside the
+   intentionally-dark "console" panels (file upload, JD link fetch) rather
+   than on the light page background — needs light text, not --ink. */
+.btn-secondary-dark {
+  border: 1px solid oklch(38% 0.01 240);
+  color: oklch(92% 0.005 220);
+  border-radius: 0.25rem;
+  transition: border-color 0.2s ease, color 0.2s ease;
+}
+.btn-secondary-dark:hover {
+  border-color: var(--signal);
+  color: var(--signal);
+}
+
 .link-signal {
   color: var(--signal-ink);
 }
@@ -136,6 +150,7 @@ body {
   .card,
   .btn-primary,
   .btn-secondary,
+  .btn-secondary-dark,
   .project-row {
     transition: none !important;
   }
