@@ -12,7 +12,7 @@ export const profile = {
   bio: [
     "I'm a B.Sc. Computer Science graduate with an M.Sc. in Media Technology from TU Ilmenau, currently based in Ilmenau, Germany and open to relocating anywhere in the country.",
     "My background spans full stack web development, spatial audio and VR research, and hands-on sensor quality assurance work. Agentic AI development (Claude Code) is a daily part of how I build things, not an occasional experiment.",
-    "The two demos on this site are things I built myself: one grew out of my own frustration navigating the German junior job market's ATS systems, the other is a lightweight web recreation of the core idea behind my Master's thesis.",
+    "The two demos on this site are things I built myself: one grew out of my own frustration navigating the German junior job market's ATS systems, the other, Spatial Lab, is a full interactive web app built around the core idea behind my Master's thesis.",
   ],
   languages: [
     { name: "English", level: "Full Professional Proficiency (C1)" },
@@ -73,15 +73,15 @@ export const profile = {
   ],
   featuredProjects: [
     {
-      slug: "spatial-audio-demo",
+      slug: "spatial-lab",
       kind: "demo",
-      name: "Interactive Spatial Audio Demo",
+      name: "Spatial Lab",
       year: "2026",
-      stack: ["Web Audio API", "TypeScript", "React"],
+      stack: ["Next.js", "TypeScript", "Three.js", "Web Audio API (HRTF)", "FastAPI", "PostgreSQL"],
       summary:
-        "Put on headphones, listen to a tone rendered with HRTF binaural panning, and guess which direction it came from. A lightweight, honest web recreation of the core idea behind my Master's thesis — not the full VR system, just the perceptual question at its heart.",
-      href: "/projects/spatial-audio-demo",
-      cta: "Try the demo",
+        "A full interactive spatial audio lab, built around the core question behind my Master's thesis: place a sound anywhere in a 3D room, hear how walls and distance reshape it, then test how accurately you can point back to it by ear alone. Its own Next.js and Three.js frontend, plus a FastAPI and PostgreSQL backend, not just a client-side toy.",
+      href: "https://spatial-lab-pi.vercel.app",
+      cta: "Try Spatial Lab",
     },
     {
       slug: "ats-checker",

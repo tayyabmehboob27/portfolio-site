@@ -8,10 +8,11 @@ so the site never says anything the CVs don't.
 
 - **Home page** (`src/app/page.tsx`) — hero, 5 featured projects, about/education/
   experience, skills, contact.
-- **Interactive Spatial Audio Demo** (`/projects/spatial-audio-demo`) — a live,
-  headphones-required browser demo using the Web Audio API's HRTF panning, built
-  as an honest, simplified web recreation of the core question behind the M.Sc.
-  thesis (not the actual VR system).
+- **Spatial Lab** (external, linked from the Projects section) — a separate,
+  full interactive spatial audio lab (Next.js/Three.js frontend, FastAPI/
+  PostgreSQL backend), built around the core question behind the M.Sc. thesis.
+  Deployed on its own at https://spatial-lab-pi.vercel.app, so this portfolio
+  just links out to it rather than hosting it in-page.
 - **ATS Resume Score Checker** (`/projects/ats-checker`) — paste a CV and job
   description, get a transparent keyword/skill-overlap score. All logic runs
   client-side in `src/lib/atsScore.ts`; nothing is sent to a server.

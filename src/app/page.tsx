@@ -80,12 +80,23 @@ export default function Home() {
                   ))}
                 </div>
                 {p.href && (
-                  <Link
-                    href={p.href}
-                    className="link-signal inline-block text-sm font-medium underline underline-offset-4 decoration-[var(--signal)] hover:decoration-2 transition-all"
-                  >
-                    {p.cta} →
-                  </Link>
+                  p.href.startsWith("http") ? (
+                    <a
+                      href={p.href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="link-signal inline-block text-sm font-medium underline underline-offset-4 decoration-[var(--signal)] hover:decoration-2 transition-all"
+                    >
+                      {p.cta} →
+                    </a>
+                  ) : (
+                    <Link
+                      href={p.href}
+                      className="link-signal inline-block text-sm font-medium underline underline-offset-4 decoration-[var(--signal)] hover:decoration-2 transition-all"
+                    >
+                      {p.cta} →
+                    </Link>
+                  )
                 )}
               </div>
             </Reveal>
