@@ -50,9 +50,13 @@ export default function Home() {
       <section id="projects" className="max-w-4xl mx-auto px-6 py-16">
         <Reveal>
           <h2 className="font-mono text-2xl font-semibold mb-2">Projects</h2>
-          <p className="text-neutral-600 mb-10 max-w-2xl">
+          <p className="text-neutral-600 mb-2 max-w-2xl">
             Three of these are live tools you can try right now. The rest is real project
             work too.
+          </p>
+          <p className="text-xs text-neutral-500 mb-10 max-w-2xl">
+            The live demos run on free hosting tiers, so the first load after a while idle can
+            take 20-30 seconds to spin back up.
           </p>
         </Reveal>
         <div>
