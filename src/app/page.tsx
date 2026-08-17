@@ -51,8 +51,8 @@ export default function Home() {
         <Reveal>
           <h2 className="font-mono text-2xl font-semibold mb-2">Projects</h2>
           <p className="text-neutral-600 mb-10 max-w-2xl">
-            Two of these are live tools you can try right now. The rest are real
-            work, described honestly, no invented metrics.
+            Three of these are live tools you can try right now. Everything else here is
+            real work too, described just as honestly, with no invented metrics.
           </p>
         </Reveal>
         <div>
