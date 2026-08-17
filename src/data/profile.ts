@@ -84,7 +84,7 @@ export const profile = {
       year: "2026",
       stack: ["Next.js", "TypeScript", "FastAPI", "PostgreSQL", "SQLAlchemy", "Recharts"],
       summary:
-        "A combined CRM, ERP, and BI tool with two role-gated demo logins to try live. The feature set mirrors the business analytics work I built and shipped professionally at Supreme Pharma: forecast-driven inventory management, RFM customer segmentation with lifetime value, a statistical comparison tool for testing whether a metric genuinely differs between two groups, and a price/margin what-if calculator. Rebuilt from scratch on a fictional company and fully synthetic data since I can't share the original. Happy to put recruiters in touch with references at Supreme Pharma directly.",
+        "A combined CRM, ERP, and BI tool with two role-gated demo logins to try live. It mirrors the inventory forecasting and BI dashboard system I built as one part of my Operations & IT Manager role at Supreme Pharma, which raised inventory management efficiency by roughly 70% after it went live. This version adds forecast-driven inventory management, RFM customer segmentation with lifetime value, a statistical comparison tool for testing whether a metric genuinely differs between two groups, and a price/margin what-if calculator. Rebuilt from scratch on a fictional company and fully synthetic data since I can't share the original. Happy to put recruiters in touch with references at Supreme Pharma directly.",
       href: "https://ledgerline-coral.vercel.app",
       cta: "Try Ledgerline",
     },

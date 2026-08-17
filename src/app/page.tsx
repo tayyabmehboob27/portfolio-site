@@ -186,7 +186,7 @@ export default function Home() {
         <Reveal>
           <h2 className="font-mono text-2xl font-semibold mb-3">Let&apos;s talk</h2>
           <p className="text-neutral-600 mb-6">
-            Open to junior software engineering roles across Germany.
+            Open to roles in Germany and across Europe.
           </p>
           <a href={`mailto:${profile.email}`} className="btn-primary inline-block px-6 py-3 font-medium">
             {profile.email}
