@@ -3,7 +3,7 @@
 
 export const profile = {
   name: "Muhammad Tayyab Mehboob",
-  title: "Software Engineer & Business Analyst",
+  title: "Software & Audio Engineer | Business Analytics",
   location: "Ilmenau, Germany",
   email: "febialdo@gmail.com",
   linkedin: "https://www.linkedin.com/in/muhammad-tayyab-mehboob-b65473128/",
