@@ -12,11 +12,11 @@ export const profile = {
   bio: [
     "I'm a B.Sc. Computer Science graduate with an M.Sc. in Media Technology from TU Ilmenau, currently based in Ilmenau, Germany and open to relocating anywhere in the country.",
     "My background spans full stack web development, spatial audio and VR research, and hands-on sensor quality assurance work. Agentic AI development (Claude Code) is a daily part of how I build things, not an occasional experiment.",
-    "The two demos on this site are things I built myself: one grew out of my own frustration navigating the German junior job market's ATS systems, the other, Spatial Lab, is a full interactive web app built around the core idea behind my Master's thesis.",
+    "Three of the projects below are live demos I built myself: Ledgerline is a CRM/ERP/BI tool showing the business analytics and inventory forecasting work I did professionally at Supreme Pharma; the ATS Score Checker grew out of my own frustration navigating the German junior job market's systems; and Spatial Lab is a full interactive web app built around the core idea behind my Master's thesis.",
   ],
   languages: [
     { name: "English", level: "Full Professional Proficiency (C1)" },
-    { name: "German", level: "A2, progressing to B1, used daily at work" },
+    { name: "German", level: "Intermediate, used daily at work" },
     { name: "Urdu", level: "Native" },
   ],
   skills: [
@@ -70,8 +70,24 @@ export const profile = {
       company: "Supreme Pharma, Pakistan",
       dates: "January 2020 – March 2021",
     },
+    {
+      title: "Software Developer and Tester",
+      company: "Anata Digital, Pakistan",
+      dates: "November 2018 – December 2019",
+    },
   ],
   featuredProjects: [
+    {
+      slug: "ledgerline",
+      kind: "demo",
+      name: "Ledgerline",
+      year: "2026",
+      stack: ["Next.js", "TypeScript", "FastAPI", "PostgreSQL", "SQLAlchemy", "Recharts"],
+      summary:
+        "A combined CRM, ERP, and BI tool with two role-gated demo logins to try live. The feature set mirrors the business analytics work I built and shipped professionally at Supreme Pharma: forecast-driven inventory management, RFM customer segmentation with lifetime value, a statistical comparison tool for testing whether a metric genuinely differs between two groups, and a price/margin what-if calculator. Rebuilt from scratch on a fictional company and fully synthetic data since I can't share the original — happy to put recruiters in touch with references at Supreme Pharma directly.",
+      href: "https://ledgerline-coral.vercel.app",
+      cta: "Try Ledgerline",
+    },
     {
       slug: "spatial-lab",
       kind: "demo",
