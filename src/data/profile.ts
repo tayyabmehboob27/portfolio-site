@@ -3,12 +3,12 @@
 
 export const profile = {
   name: "Muhammad Tayyab Mehboob",
-  title: "Software Engineer | AI Native Full Stack Development",
+  title: "Software Engineer & Business Analyst",
   location: "Ilmenau, Germany",
   email: "febialdo@gmail.com",
   linkedin: "https://www.linkedin.com/in/muhammad-tayyab-mehboob-b65473128/",
   tagline:
-    "Recent Computer Science and Media Technology graduate who uses agentic AI tools like Claude Code as a genuine daily part of building software, with real full stack, spatial audio, and VR research experience behind it.",
+    "Recent Computer Science and Media Technology graduate working across full-stack software engineering and business analytics, forecasting, dashboards, and data-driven decision tools alongside spatial audio and VR research, with agentic AI tools like Claude Code as a genuine daily part of how I build all of it.",
   bio: [
     "I'm a B.Sc. Computer Science graduate with an M.Sc. in Media Technology from TU Ilmenau, currently based in Ilmenau, Germany and open to relocating anywhere in the country.",
     "My background spans full stack web development, spatial audio and VR research, and hands-on sensor quality assurance work. Agentic AI development (Claude Code) is a daily part of how I build things, not an occasional experiment.",

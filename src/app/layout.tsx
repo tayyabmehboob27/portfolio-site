@@ -21,7 +21,7 @@ const bodyFont = IBM_Plex_Sans({
 });
 
 export const metadata: Metadata = {
-  title: `${profile.name} — Software Engineer`,
+  title: `${profile.name} — ${profile.title}`,
   description: profile.tagline,
 };
 
