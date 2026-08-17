@@ -362,7 +362,7 @@ export function scoreResume(cvText: string, jdText: string): ScoreResult {
   const quantApplicable = bulletCount >= 3;
   const quantScore = Math.round(quantRatio * 100);
   if (quantApplicable && quantRatio < 0.3) {
-    missingPoints.push("Few bullet points include numbers or measurable results. Quantified impact (e.g. \"reduced load time by 40%\") scores better with most ATS-adjacent tools");
+    missingPoints.push("Few bullet points include numbers or measurable results. Quantified impact (e.g. \"reduced load time by 40%\") scores better with most ATS adjacent tools");
   } else if (quantApplicable && quantRatio >= 0.5) {
     standoutPoints.push("Good use of quantified, measurable results in bullet points");
   }

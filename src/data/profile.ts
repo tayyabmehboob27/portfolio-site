@@ -8,10 +8,10 @@ export const profile = {
   email: "febialdo@gmail.com",
   linkedin: "https://www.linkedin.com/in/muhammad-tayyab-mehboob-b65473128/",
   tagline:
-    "B.Sc. Computer Science and M.Sc. Media Technology graduate working across full-stack software engineering and business analytics, forecasting, dashboards, and data-driven decision tools alongside spatial audio and VR research, with agentic AI tools like Claude Code as a genuine daily part of how I build all of it.",
+    "B.Sc. Computer Science and M.Sc. Media Technology graduate working across full stack software engineering and business analytics, forecasting, dashboards, and data driven decision tools alongside spatial audio and VR research, with agentic AI tools like Claude Code as a genuine daily part of how I build all of it.",
   bio: [
     "I'm a B.Sc. Computer Science graduate with an M.Sc. in Media Technology from TU Ilmenau, currently based in Ilmenau, Germany and open to relocating anywhere in the country.",
-    "My background spans full stack web development, spatial audio and VR research, and hands-on sensor quality assurance work. Agentic AI development (Claude Code) is a daily part of how I build things, not an occasional experiment.",
+    "My background spans full stack web development, spatial audio and VR research, and hands on sensor quality assurance work. Agentic AI development (Claude Code) is a daily part of how I build things, not an occasional experiment.",
     "Three of the projects below are live demos I built myself: Ledgerline is a CRM/ERP/BI tool showing the business analytics and inventory forecasting work I did professionally at Supreme Pharma; the ATS Score Checker grew out of my own frustration navigating the German junior job market's systems; and Spatial Lab is a full interactive web app built around the core idea behind my Master's thesis.",
   ],
   languages: [
@@ -84,7 +84,7 @@ export const profile = {
       year: "2026",
       stack: ["Next.js", "TypeScript", "FastAPI", "PostgreSQL", "SQLAlchemy", "Recharts"],
       summary:
-        "A combined CRM, ERP, and BI tool with two role-gated demo logins to try live. It mirrors the inventory forecasting and BI dashboard system I built as one part of my Operations & IT Manager role at Supreme Pharma, which raised inventory management efficiency by roughly 70% after it went live. Rebuilt from scratch on a fictional company and fully synthetic data since I can't share the original, with RFM customer segmentation, a statistical comparison tool, and a price/margin what-if calculator added on top for this demo. Happy to put recruiters in touch with references at Supreme Pharma directly.",
+        "A combined CRM, ERP, and BI tool with two role based demo logins to try live. It mirrors the inventory forecasting and BI dashboard system I built as one part of my Operations & IT Manager role at Supreme Pharma, which raised inventory management efficiency by roughly 70% after it went live. Rebuilt from scratch on a fictional company and fully synthetic data since I can't share the original, with RFM customer segmentation, a statistical comparison tool, and a price/margin scenario calculator added on top for this demo. Happy to put recruiters in touch with references at Supreme Pharma directly.",
       href: "https://ledgerline-coral.vercel.app",
       cta: "Try Ledgerline",
     },
@@ -95,7 +95,7 @@ export const profile = {
       year: "2026",
       stack: ["Next.js", "TypeScript", "Three.js", "Web Audio API (HRTF)", "FastAPI", "PostgreSQL"],
       summary:
-        "A full interactive spatial audio lab, built around the core question behind my Master's thesis: place a sound anywhere in a 3D room, hear how walls and distance reshape it, then test how accurately you can point back to it by ear alone. Its own Next.js and Three.js frontend, plus a FastAPI and PostgreSQL backend, not just a client-side toy.",
+        "A full interactive spatial audio lab, built around the core question behind my Master's thesis: place a sound anywhere in a 3D room, hear how walls and distance reshape it, then test how accurately you can point back to it by ear alone. Its own Next.js and Three.js frontend, plus a FastAPI and PostgreSQL backend, not just a client side toy.",
       href: "https://spatial-lab-pi.vercel.app",
       cta: "Try Spatial Lab",
     },
@@ -104,9 +104,9 @@ export const profile = {
       kind: "demo",
       name: "ATS Resume Score Checker",
       year: "2026",
-      stack: ["TypeScript", "React", "keyword-overlap heuristic"],
+      stack: ["TypeScript", "React", "keyword overlap heuristic"],
       summary:
-        "Paste a CV and a job description, get back an honest, transparent keyword/skill-overlap score with a breakdown of what matched and what's missing. Built after doing this scoring by hand, over and over, during my own job search.",
+        "Paste a CV and a job description, get back an honest, transparent keyword and skill overlap score with a breakdown of what matched and what's missing. Built after doing this scoring by hand, over and over, during my own job search.",
       href: "/projects/ats-checker",
       cta: "Try the tool",
     },
@@ -117,7 +117,7 @@ export const profile = {
       year: "2025 – 2026",
       stack: ["Unity", "Meta XR Acoustics SDK", "C#", "R", "Claude Code"],
       summary:
-        "Built a full experimental VR platform in Unity with head-tracked binaural rendering and acoustic ray tracing. Participants had to reorient themselves in 3D space using spatial audio alone, no visual cues. Ran a controlled study with 24 participants: they recovered orientation with 63% accuracy from audio cues alone, well above chance. Used Claude Code daily to accelerate debugging and iteration. Graded 1.3, completed in 6 months.",
+        "Built a full experimental VR platform in Unity with head tracked binaural rendering and acoustic ray tracing. Participants had to reorient themselves in 3D space using spatial audio alone, no visual cues. Ran a controlled study with 24 participants: they recovered orientation with 63% accuracy from audio cues alone, well above chance. Used Claude Code daily to accelerate debugging and iteration. Graded 1.3, completed in 6 months.",
       href: null,
       cta: null,
     },
@@ -128,7 +128,7 @@ export const profile = {
       year: "2024",
       stack: ["TypeScript", "React", "Firebase", "Firestore", "Generative AI APIs"],
       summary:
-        "A full stack collaborative web application for live, concurrent multi-user data management. Built the React/TypeScript frontend and a Firestore-backed data layer end to end, with a REST API-first integration layer for extensibility. Connected Generative AI APIs to automate roughly 40% of the content generation workflow.",
+        "A full stack collaborative web application for live, concurrent multi user data management. Built the React/TypeScript frontend and a Firestore backed data layer end to end, with a REST API driven integration layer for extensibility. Connected Generative AI APIs to automate roughly 40% of the content generation workflow.",
       href: null,
       cta: null,
     },
@@ -139,7 +139,7 @@ export const profile = {
       year: "2018",
       stack: ["Android Studio", "Firebase"],
       summary:
-        "A live blood donor matching mobile app with a Firebase real-time database backend. My first real app, built purely out of curiosity years before it was ever coursework, and awarded 3rd place in a university-wide competition.",
+        "A live blood donor matching mobile app with a Firebase real time database backend. My first real app, built purely out of curiosity years before it was ever coursework, and awarded 3rd place in a university wide competition.",
       href: null,
       cta: null,
     },
