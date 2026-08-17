@@ -283,7 +283,7 @@ export function scoreResume(cvText: string, jdText: string): ScoreResult {
     );
   }
   if (matchedKeywords.length >= 5) {
-    standoutPoints.push(`Strong keyword overlap — ${matchedKeywords.length} matched terms including ${matchedKeywords.slice(0, 4).join(", ")}`);
+    standoutPoints.push(`Strong keyword overlap: ${matchedKeywords.length} matched terms including ${matchedKeywords.slice(0, 4).join(", ")}`);
   }
 
   // --- 2. Job title alignment ---
@@ -302,7 +302,7 @@ export function scoreResume(cvText: string, jdText: string): ScoreResult {
   if (yearsRequired !== null) {
     if (yearsInCv === null) {
       experienceScore = 40;
-      missingPoints.push(`JD asks for ${yearsRequired}+ years of experience — couldn't find a clear experience duration in your CV`);
+      missingPoints.push(`JD asks for ${yearsRequired}+ years of experience, couldn't find a clear experience duration in your CV`);
     } else if (yearsInCv + 1 < yearsRequired) {
       experienceScore = 20;
       hardFilterFailed = true;
@@ -323,7 +323,7 @@ export function scoreResume(cvText: string, jdText: string): ScoreResult {
   if (jdDegree) {
     if (!cvDegree) {
       educationScore = 30;
-      missingPoints.push(`JD expects a ${jdDegree.label} degree — none detected in your CV`);
+      missingPoints.push(`JD expects a ${jdDegree.label} degree, none detected in your CV`);
     } else if (cvDegree.rank < jdDegree.rank) {
       educationScore = 50;
       missingPoints.push(`JD expects a ${jdDegree.label} degree; your CV shows a ${cvDegree.label}`);
@@ -346,13 +346,13 @@ export function scoreResume(cvText: string, jdText: string): ScoreResult {
   let formattingScore = Math.round((headersFound.length / 3) * 100);
   if (cvText.trim().length < 200) {
     formattingScore = Math.min(formattingScore, 30);
-    redFlags.push("Very little text was extracted from your CV — if this came from a file, it may contain tables, images, or text boxes that many real ATS parsers also can't read.");
+    redFlags.push("Very little text was extracted from your CV. If this came from a file, it may contain tables, images, or text boxes that many real ATS parsers also can't read.");
   }
   if (/[►✦❖]/.test(cvText)) {
-    redFlags.push("Your CV uses decorative bullet characters that some older ATS parsers render as question marks or skip entirely — plain -, •, or * are safer.");
+    redFlags.push("Your CV uses decorative bullet characters that some older ATS parsers render as question marks or skip entirely, plain -, •, or * are safer.");
   }
   if (headersMissing.length > 0) {
-    missingPoints.push(`Standard section headers not detected: ${headersMissing.join(", ")} — ATS parsers match headings against a known list, so nonstandard labels (e.g. "My Journey" instead of "Experience") can get skipped.`);
+    missingPoints.push(`Standard section headers not detected: ${headersMissing.join(", ")}. ATS parsers match headings against a known list, so nonstandard labels (e.g. "My Journey" instead of "Experience") can get skipped.`);
   } else {
     standoutPoints.push("All standard section headers detected (Experience, Education, Skills)");
   }
@@ -362,7 +362,7 @@ export function scoreResume(cvText: string, jdText: string): ScoreResult {
   const quantApplicable = bulletCount >= 3;
   const quantScore = Math.round(quantRatio * 100);
   if (quantApplicable && quantRatio < 0.3) {
-    missingPoints.push("Few bullet points include numbers or measurable results — quantified impact (e.g. \"reduced load time by 40%\") scores better with most ATS-adjacent tools");
+    missingPoints.push("Few bullet points include numbers or measurable results. Quantified impact (e.g. \"reduced load time by 40%\") scores better with most ATS-adjacent tools");
   } else if (quantApplicable && quantRatio >= 0.5) {
     standoutPoints.push("Good use of quantified, measurable results in bullet points");
   }

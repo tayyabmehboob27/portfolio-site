@@ -102,7 +102,7 @@ export async function POST(req: NextRequest) {
       return NextResponse.json(
         {
           error:
-            "Couldn't find readable text on that page — many job boards render the posting with JavaScript, which this can't execute. Try pasting the text instead.",
+            "Couldn't find readable text on that page. Many job boards render the posting with JavaScript, which this can't execute. Try pasting the text instead.",
         },
         { status: 422 }
       );

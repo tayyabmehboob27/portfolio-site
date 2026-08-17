@@ -95,9 +95,9 @@ export default function AtsChecker() {
         raw word overlap.{" "}
         <strong className="text-[var(--ink)]">
           Still a simplified heuristic I built myself, not a certified ATS
-          product
+          product.
         </strong>{" "}
-        — treat the score as a directional signal, not a verdict. Your CV
+        Treat the score as a directional signal, not a verdict. Your CV
         text is processed entirely in your browser. The one exception is the
         optional "paste a link" option for the job description, which goes
         through a small server function just to fetch that page, since
@@ -158,7 +158,7 @@ export default function AtsChecker() {
               </button>
               {cvFileName && !fileLoading && (
                 <p className="text-xs text-neutral-400">
-                  {cvFileName} — {cv.length.toLocaleString()} characters extracted
+                  {cvFileName} ({cv.length.toLocaleString()} characters extracted)
                 </p>
               )}
               {!cvFileName && !fileLoading && (
@@ -217,7 +217,7 @@ export default function AtsChecker() {
               <div className="flex-1 overflow-auto text-xs text-neutral-400 leading-relaxed">
                 {jd
                   ? `${jd.slice(0, 600)}${jd.length > 600 ? "…" : ""}`
-                  : "Fetched text will preview here. Some job boards render postings with JavaScript and can't be fetched this way — paste the text instead if that happens."}
+                  : "Fetched text will preview here. Some job boards render postings with JavaScript and can't be fetched this way, paste the text instead if that happens."}
               </div>
             </div>
           )}
@@ -335,7 +335,7 @@ export default function AtsChecker() {
                   </p>
                   <div className="flex flex-wrap gap-2">
                     {result.missingKeywords.length === 0 && (
-                      <span className="text-sm text-neutral-500">Nothing missing — full overlap.</span>
+                      <span className="text-sm text-neutral-500">Nothing missing, full overlap.</span>
                     )}
                     {result.missingKeywords.map((k) => (
                       <span

@@ -23,7 +23,7 @@ export const profile = {
     {
       category: "AI & Agentic Tooling",
       items: [
-        "Agentic AI assisted development (Claude Code) — daily workflow",
+        "Agentic AI assisted development (Claude Code), daily workflow",
         "Generative AI API integration",
         "Prompt engineering",
       ],
@@ -84,7 +84,7 @@ export const profile = {
       year: "2026",
       stack: ["Next.js", "TypeScript", "FastAPI", "PostgreSQL", "SQLAlchemy", "Recharts"],
       summary:
-        "A combined CRM, ERP, and BI tool with two role-gated demo logins to try live. The feature set mirrors the business analytics work I built and shipped professionally at Supreme Pharma: forecast-driven inventory management, RFM customer segmentation with lifetime value, a statistical comparison tool for testing whether a metric genuinely differs between two groups, and a price/margin what-if calculator. Rebuilt from scratch on a fictional company and fully synthetic data since I can't share the original — happy to put recruiters in touch with references at Supreme Pharma directly.",
+        "A combined CRM, ERP, and BI tool with two role-gated demo logins to try live. The feature set mirrors the business analytics work I built and shipped professionally at Supreme Pharma: forecast-driven inventory management, RFM customer segmentation with lifetime value, a statistical comparison tool for testing whether a metric genuinely differs between two groups, and a price/margin what-if calculator. Rebuilt from scratch on a fictional company and fully synthetic data since I can't share the original. Happy to put recruiters in touch with references at Supreme Pharma directly.",
       href: "https://ledgerline-coral.vercel.app",
       cta: "Try Ledgerline",
     },
@@ -139,7 +139,7 @@ export const profile = {
       year: "2018",
       stack: ["Android Studio", "Firebase"],
       summary:
-        "A live blood donor matching mobile app with a Firebase real-time database backend. Awarded 3rd place in a university-wide competition — my first real app, built purely out of curiosity years before it was ever coursework.",
+        "A live blood donor matching mobile app with a Firebase real-time database backend. My first real app, built purely out of curiosity years before it was ever coursework, and awarded 3rd place in a university-wide competition.",
       href: null,
       cta: null,
     },

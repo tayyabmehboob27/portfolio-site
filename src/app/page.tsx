@@ -123,7 +123,7 @@ export default function Home() {
                 {profile.education.map((e) => (
                   <div key={e.degree}>
                     <p className="font-medium text-[var(--ink)]">
-                      {e.degree} <span className="text-neutral-600 font-normal">— {e.school}</span>
+                      {e.degree} <span className="text-neutral-600 font-normal">at {e.school}</span>
                     </p>
                     <p className="text-sm text-neutral-600">{e.dates}</p>
                     <p className="text-sm text-neutral-700">{e.detail}</p>
@@ -153,7 +153,7 @@ export default function Home() {
               {profile.languages.map((l) => (
                 <div key={l.name} className="text-sm">
                   <span className="font-medium text-[var(--ink)]">{l.name}</span>
-                  <span className="text-neutral-600"> — {l.level}</span>
+                  <span className="text-neutral-600">: {l.level}</span>
                 </div>
               ))}
             </div>
